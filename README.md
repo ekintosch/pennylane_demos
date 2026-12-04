@@ -3,4 +3,4 @@ Some demos I Selected off of PennyLane.ai. I change some lines to install needed
 
 ## Index
 
-1. Quantum Transfer Learning [original here] (https://www.pennylane.ai/demos/tutorial_quantum_transfer_learning)
+1. Quantum Transfer Learning [original here](https://www.pennylane.ai/demos/tutorial_quantum_transfer_learning)
